@@ -4,9 +4,9 @@
 
 **AI Agent Hackathon 2026 — Cosmicraft Labs**
 
-- **Live Demo URL:** `https://queryguard-ai.vercel.app/`
-- **3-Minute Demo Video:** `https://drive.google.com/drive/folders/1vYJSbaR2_A_sC0w36BZVp2ARnX2MztKY?usp=drive_link`
-- **Backend API (Render):** `https://queryguard-ai-doh4.onrender.com`
+- **Live Demo URL:** [https://queryguard-ai.vercel.app](https://queryguard-ai.vercel.app)
+- **3-Minute Demo Video:** [Watch Demo on Google Drive](https://drive.google.com/drive/folders/1vYJSbaR2_A_sC0w36BZVp2ARnX2MztKY?usp=drive_link)
+- **Backend API (Render):** [https://queryguard-ai-doh4.onrender.com](https://queryguard-ai-doh4.onrender.com)
 
 ---
 
