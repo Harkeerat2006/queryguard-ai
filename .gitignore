@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+
+# SQLite local runtime files (auto-seeded on startup)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+
+# OS / Editor / Temp
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
